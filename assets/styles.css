@@ -73,3 +73,5 @@ a.tile:hover .disc{transform:scale(1.06) rotate(-4deg)}
 .cols>*{min-width:0}
 .hint{display:none;font-size:13px;margin:10px 0 0}
 @media (max-width:640px){.hint{display:block}}
+
+.copy.plain{background:var(--deep);box-shadow:0 8px 20px rgba(34,37,43,.25)}
